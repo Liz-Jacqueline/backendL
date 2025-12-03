@@ -10,11 +10,26 @@
 <%= c %>
 
 <a href="/info/<%= c %>">enviar datos</a>
-<ul>
-    <% artistas.forEach(function(artista) { %>
-        <li><%= artista %></li>
-    <% }) %>
-</ul>
+
+<!-- TABLA DE ARTISTAS -->
+<h2>Artistas</h2>
+
+<table border="1" cellpadding="8" style="border-collapse: collapse;">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Nombre del artista</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% artistas.forEach(function(artista, index) { %>
+            <tr>
+                <td><%= index + 1 %></td>
+                <td><%= artista %></td>
+            </tr>
+        <% }) %>
+    </tbody>
+</table>
 
 <p>
 Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam voluptas facere voluptate, quia qui 
